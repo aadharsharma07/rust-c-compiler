@@ -5,15 +5,22 @@ This is the source of truth for the course structure. It has three parts, done i
 | Part | What | Lessons | Est. time |
 |---|---|---|---|
 | **1. Learn Rust** | Rust from zero, for a Python programmer, through small Rust projects | 22 | ~80–110 h |
-| **2. Learn Compilers** | How languages are processed, and how the machine runs code, practised by hand and with Python's `tokenize`/`ast`/`dis` | 11 | ~40–60 h |
+| **2. Learn Compilers** | Short refreshers of the compiler theory from the video series, then the machine itself (binary, CPU, x86-64, the stack) in depth | 11 | ~25–38 h |
 | **3. Build the Compiler** | A C compiler (`rcc`) in Rust that emits x86-64 assembly, checked by the official test suite | 43 | ~240–350 h |
 
-At about 8 hours/week, that's about **11–16 months** in total:
+At about 8 hours/week, that's about **10–14 months** in total:
 - Part 1: about 3 months
-- Part 2: about 1.5 months
+- Part 2: about 1 month
 - Part 3 to a working compiler (through Unit 11): about 3 months more
 
+**Where the time goes:** compiler *theory* is already covered by the video series I watched
+before starting (see [VIDEOS.md](VIDEOS.md)). So this course spends its time on **Rust** (Part 1)
+and on **building the compiler in Rust** (Part 3). Theory lessons are short refreshers that say
+"as explained in *video title*, …; now we will …", and build lessons link the relevant video
+instead of re-teaching it.
+
 **Lesson types:**
+- **Refresher:** recaps a video as a checklist, then covers only what the course adds
 - **Learning:** explanation + exercises
 - **Project:** a small standalone program
 - **Builds X:** adds a piece of the compiler
@@ -68,24 +75,24 @@ At about 8 hours/week, that's about **11–16 months** in total:
 
 # Part 2: Learn Compilers · [part-2-learn-compilers/](part-2-learn-compilers/)
 
-## Unit 5: How Languages Are Processed (~18–26 h)
+## Unit 5: How Languages Are Processed (~6–11 h · refreshers of videos 1–4 and 6)
 | Lesson | Type | Time |
 |---|---|---|
-| [5.1 Compilers and interpreters](part-2-learn-compilers/unit-5-how-languages-are-processed/5.1-compilers-and-interpreters.md) (phases; compiler vs. interpreter vs. bytecode VM; how CPython runs your code) | Learning | 3–4 h |
-| [5.2 Lexing](part-2-learn-compilers/unit-5-how-languages-are-processed/5.2-lexing.md) (tokens, regular expressions, finite automata, longest match; Python's `tokenize`) | Learning | 3–5 h |
-| [5.3 Grammars and parsing](part-2-learn-compilers/unit-5-how-languages-are-processed/5.3-grammars-and-parsing.md) (BNF, derivations, parse trees, ambiguity, precedence/associativity, recursive descent by hand) | Learning | 5–7 h |
-| [5.4 ASTs and semantic analysis](part-2-learn-compilers/unit-5-how-languages-are-processed/5.4-asts-and-semantic-analysis.md) (AST vs. parse tree; Python's `ast`; scopes, symbol tables, type checking) | Learning | 4–5 h |
-| [5.5 Intermediate representations](part-2-learn-compilers/unit-5-how-languages-are-processed/5.5-intermediate-representations.md) (three-address code, why IRs exist; Python's `dis` bytecode as an IR) | Learning | 3–5 h |
+| [5.1 Compilers and interpreters](part-2-learn-compilers/unit-5-how-languages-are-processed/5.1-compilers-and-interpreters.md) (video 1; `rcc`'s pipeline as Rust types; reading your first C program) | Refresher | 1–2 h |
+| [5.2 Lexing](part-2-learn-compilers/unit-5-how-languages-are-processed/5.2-lexing.md) (video 2; C's token regexes; tokens as a Rust enum) | Refresher | 1–2 h |
+| [5.3 Grammars and parsing](part-2-learn-compilers/unit-5-how-languages-are-processed/5.3-grammars-and-parsing.md) (video 3; EBNF; recursive descent by hand and in Rust) | Refresher | 2–3 h |
+| [5.4 ASTs and semantic analysis](part-2-learn-compilers/unit-5-how-languages-are-processed/5.4-asts-and-semantic-analysis.md) (video 4; C variables, `if`, `while`; C vs. Python scopes; unique renaming) | Refresher | 1–2 h |
+| [5.5 Intermediate representations](part-2-learn-compilers/unit-5-how-languages-are-processed/5.5-intermediate-representations.md) (video 6; TACKY by hand; TACKY as Rust enums) | Refresher | 1–2 h |
 
-## Unit 6: The Machine (~21–29 h)
+## Unit 6: The Machine (~19–27 h)
 | Lesson | Type | Time |
 |---|---|---|
 | [6.1 Numbers in binary](part-2-learn-compilers/unit-6-the-machine/6.1-numbers-in-binary.md) (binary, hex, two's complement, overflow, sign/zero extension) | Learning | 3–4 h |
 | [6.2 How a CPU runs code](part-2-learn-compilers/unit-6-the-machine/6.2-how-a-cpu-runs-code.md) (fetch–decode–execute, registers, memory, flags) | Learning | 3–4 h |
 | [6.3 Reading x86-64 assembly](part-2-learn-compilers/unit-6-the-machine/6.3-reading-x86-64-assembly.md) (AT&T syntax, core instructions, Godbolt; running x86-64 on Apple Silicon) | Learning | 5–7 h |
 | [6.4 The stack and function calls](part-2-learn-compilers/unit-6-the-machine/6.4-the-stack-and-calls.md) (stack frames, `rbp`/`rsp`, `call`/`ret`, the System V calling convention) | Learning | 4–6 h |
-| [6.5 The toolchain](part-2-learn-compilers/unit-6-the-machine/6.5-the-toolchain.md) (preprocessor, compiler, assembler, linker, object files, symbols; setting up the test suite) | Learning | 3–4 h |
-| [6.6 The back end at a glance](part-2-learn-compilers/unit-6-the-machine/6.6-back-end-overview.md) (code generation, optimisation, register allocation; a map of Part 3) | Learning | 3–4 h |
+| [6.5 The toolchain](part-2-learn-compilers/unit-6-the-machine/6.5-the-toolchain.md) (video 9; the four stages on a Mac; setting up the test suite) | Refresher | 2–3 h |
+| [6.6 The back end at a glance](part-2-learn-compilers/unit-6-the-machine/6.6-back-end-overview.md) (videos 7–8; hand-compiling TACKY through `rcc`'s passes; a map of Part 3) | Refresher | 2–3 h |
 
 ---
 
@@ -150,20 +157,20 @@ At about 8 hours/week, that's about **11–16 months** in total:
 | [12.8 Memory](part-3-build-the-compiler/unit-12-type-system/12.8-memory.md) | Builds `void`, `sizeof`, `malloc` | 5–8 h |
 | [12.9 Structs](part-3-build-the-compiler/unit-12-type-system/12.9-structs.md) | Builds structs | 15–25 h |
 
-## Unit 13: Optimisation (tests: ch. 19) (~29–42 h)
+## Unit 13: Optimisation (tests: ch. 19) (~28–41 h)
 | Lesson | Type | Time |
 |---|---|---|
-| [13.1 What optimisers do](part-3-build-the-compiler/unit-13-optimisation/13.1-what-optimisers-do.md) | Learning | 2–3 h |
+| [13.1 What optimisers do](part-3-build-the-compiler/unit-13-optimisation/13.1-what-optimisers-do.md) | Refresher (videos 5, 7) | 1–2 h |
 | [13.2 Constant folding](part-3-build-the-compiler/unit-13-optimisation/13.2-constant-folding.md) | Builds constant folding | 4–6 h |
 | [13.3 Control-flow graphs](part-3-build-the-compiler/unit-13-optimisation/13.3-control-flow-graphs.md) | Builds CFG + unreachable-code elimination | 6–8 h |
 | [13.4 Dataflow analysis](part-3-build-the-compiler/unit-13-optimisation/13.4-dataflow-analysis.md) | Builds dataflow framework | 6–10 h |
 | [13.5 Copy propagation](part-3-build-the-compiler/unit-13-optimisation/13.5-copy-propagation.md) | Builds copy propagation | 6–8 h |
 | [13.6 Dead stores](part-3-build-the-compiler/unit-13-optimisation/13.6-dead-stores.md) | Builds dead-store elimination | 5–7 h |
 
-## Unit 14: Register Allocation (tests: ch. 20) (~28–41 h)
+## Unit 14: Register Allocation (tests: ch. 20) (~27–40 h)
 | Lesson | Type | Time |
 |---|---|---|
-| [14.1 Why registers matter](part-3-build-the-compiler/unit-14-register-allocation/14.1-why-registers-matter.md) | Learning | 2–3 h |
+| [14.1 Why registers matter](part-3-build-the-compiler/unit-14-register-allocation/14.1-why-registers-matter.md) | Refresher (video 8) | 1–2 h |
 | [14.2 Interference](part-3-build-the-compiler/unit-14-register-allocation/14.2-interference.md) | Builds interference graph | 6–8 h |
 | [14.3 Graph colouring](part-3-build-the-compiler/unit-14-register-allocation/14.3-graph-colouring.md) | Builds register allocator | 12–18 h |
 | [14.4 Coalescing](part-3-build-the-compiler/unit-14-register-allocation/14.4-coalescing.md) | Builds coalescing | 8–12 h |

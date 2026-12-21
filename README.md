@@ -8,8 +8,9 @@ The finished compiler turns a large subset of C into x86-64 assembly, then uses 
 | Path | What it is |
 |---|---|
 | `curriculum/README.md` | The syllabus: 3 parts, 14 units, 76 lessons, with time estimates |
+| `curriculum/VIDEOS.md` | The compiler video series I watched first, and which lessons refresh each video |
 | `curriculum/part-1-learn-rust/` | Rust from zero, for a Python programmer, through small projects |
-| `curriculum/part-2-learn-compilers/` | Compiler concepts and how the machine runs code (no compiler code yet) |
+| `curriculum/part-2-learn-compilers/` | Short refreshers of the video series' theory, then how the machine runs code (no compiler code yet) |
 | `curriculum/part-3-build-the-compiler/` | Building `rcc` lesson by lesson, checked by the official test suite |
 | `LEARNER.md` | Who the course is pitched at, and how to teach it |
 | `PROGRESS.md` | Where I am right now |
