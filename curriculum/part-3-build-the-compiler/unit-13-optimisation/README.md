@@ -14,17 +14,17 @@
 ## Lessons
 | Lesson | Type | Time |
 |---|---|---|
-| [13.1 What optimisers do](13.1-what-optimisers-do.md) | Learning | 2–3 h |
+| [13.1 What optimisers do](13.1-what-optimisers-do.md) | Refresher (videos 5, 7) | 1–2 h |
 | [13.2 Constant folding](13.2-constant-folding.md) | Builds constant folding | 4–6 h |
 | [13.3 Control-flow graphs](13.3-control-flow-graphs.md) | Builds CFG + unreachable-code elimination | 6–8 h |
 | [13.4 Dataflow analysis](13.4-dataflow-analysis.md) | Builds dataflow framework | 6–10 h |
 | [13.5 Copy propagation](13.5-copy-propagation.md) | Builds copy propagation | 6–8 h |
 | [13.6 Dead stores](13.6-dead-stores.md) | Builds dead-store elimination | 5–7 h |
 
-Total: about 29–42 h.
+Total: about 28–41 h.
 
 ## How to work through it
-13.1 is reading and Godbolt only. 13.2 adds the flags and the pipeline loop. 13.3 and 13.4 build the infrastructure (13.4 has no new flag of its own). 13.5 and 13.6 are the two passes that use it. Do the dataflow tables by hand before you code each analysis: if you can't fill in the table, you can't debug the code.
+13.1 is a short refresher of videos 5 and 7, plus Godbolt. 13.2 adds the flags and the pipeline loop. 13.3 and 13.4 build the infrastructure (13.4 has no new flag of its own). 13.5 and 13.6 are the two passes that use it. Do the dataflow tables by hand before you code each analysis: if you can't fill in the table, you can't debug the code.
 
 ## What comes next
 Run the whole suite with `--optimize` (every earlier chapter as well as 19), and write a `JOURNAL.md` entry comparing one test program's assembly before and after. Then go on to [Unit 14: Register Allocation](../unit-14-register-allocation/README.md). Its liveness analysis is the same idea as 13.6, run on assembly with your 13.4 framework, so keep that framework generic.

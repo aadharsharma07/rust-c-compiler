@@ -31,6 +31,6 @@ fills the last gaps before a compiler: recursive trees with `Box`, shared owners
 Lessons 4.3 (`peekable`) and 4.4 (`Box`, recursive enums) matter most: your lexer and syntax trees build on them.
 
 ## What comes next
-That's the end of Part 1. Part 2, Unit 5 (How Languages Are Processed) puts Rust aside to teach
-what a compiler does (lexing, grammars, parsing, syntax trees, IRs), practised by hand and with
-Python's `tokenize`, `ast` and `dis`.
+That's the end of Part 1. Part 2, Unit 5 (How Languages Are Processed) is a short refresher of
+the compiler theory from the video series (see [VIDEOS.md](../../VIDEOS.md)), plus the C syntax
+and the exact rules `rcc` will use, practised by hand.

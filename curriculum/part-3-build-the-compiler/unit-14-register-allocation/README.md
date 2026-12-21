@@ -1,6 +1,6 @@
 # Unit 14 — Register Allocation (tests: ch. 20)
 
-**Part:** 3 — Build the Compiler · **Est. time:** ~28–41 h
+**Part:** 3 — Build the Compiler · **Est. time:** ~27–40 h
 
 ## Goal
 Since Unit 9, every pseudoregister has had its own stack slot, so almost every instruction your compiler emits touches
@@ -23,7 +23,7 @@ callee-saved registers) and 13.6 (liveness).
 ## Lessons
 | Lesson | Type | Time |
 |---|---|---|
-| [14.1 Why registers matter](14.1-why-registers-matter.md) | Learning | 2–3 h |
+| [14.1 Why registers matter](14.1-why-registers-matter.md) | Refresher (video 8) | 1–2 h |
 | [14.2 Interference](14.2-interference.md) | Builds interference graph | 6–8 h |
 | [14.3 Graph colouring](14.3-graph-colouring.md) | Builds register allocator | 12–18 h |
 | [14.4 Coalescing](14.4-coalescing.md) | Builds coalescing | 8–12 h |
